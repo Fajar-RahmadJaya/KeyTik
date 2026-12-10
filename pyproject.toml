@@ -7,7 +7,7 @@ authors = [
 ]
 license = "Apache-2.0"
 readme = "README.md"
-requires-python = ">=3.10,<3.13"
+requires-python = ">=3.11,<3.13"
 dependencies = [
     "keyboard (>=0.13.5,<0.14.0)",
     "requests>=2.34.2,<3.0.0",
